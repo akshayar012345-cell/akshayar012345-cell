@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Akshaya 👋
 
-<!--
-**akshayar012345-cell/akshayar012345-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 10th Grade Student from India  
+💻 Beginner in Programming  
 
-Here are some ideas to get you started:
+✨ Curious learner who enjoys understanding how things work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## ⚡ Interests
+- 🧪 Electrical & Science Projects  
+- 💻 Programming  
+- 🔌 Electronics  
+- 🧠 Problem Solving
+
+---
+
+## 🛠️ Skills
+- Python
+- Science & Electronics
+
+---
+
+## 📚 Currently Learning
+- Git & GitHub  
+- Programming basics  
+
+---
+
+## 🚀 Future Goals
+- Build small coding projects  
+- Explore different areas in technology
+- Improve my problem-solving skills  
+
+---
+
+✨ Just starting my journey in tech! Building step by step!
